@@ -1,0 +1,220 @@
+/* ================= GLOBAL ================= */
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+}
+
+/* ================= LOGIN ================= */
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Glass Card */
+.card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(14px);
+  padding: 30px;
+  border-radius: 16px;
+  width: 350px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+  color: white;
+}
+
+/* Inputs inside glass */
+.card input {
+  background: rgba(255,255,255,0.9);
+  color: black;
+}
+
+/* ================= COMMON ================= */
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  outline: none;
+  font-size: 14px;
+}
+
+input:focus, select:focus {
+  border-color: #667eea;
+}
+
+/* ================= BUTTONS ================= */
+
+button {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.primary {
+  background: linear-gradient(135deg, #ff7a18, #ff5500);
+  color: white;
+}
+
+.primary:hover {
+  transform: scale(1.03);
+}
+
+.success {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+}
+
+.success:hover {
+  transform: scale(1.03);
+}
+
+/* ================= DASHBOARD ================= */
+
+.container {
+  max-width: 1100px;
+  margin: 40px auto;
+}
+
+/* White Card */
+.table-card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+/* ================= FILTER ================= */
+
+.filter-box {
+  background: #eef2ff;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.filter-row input,
+.filter-row select {
+  flex: 1;
+  min-width: 150px;
+}
+
+/* ================= TABLE ================= */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th {
+  background: linear-gradient(135deg, #667eea, #5a67d8);
+  color: white;
+  font-weight: 600;
+}
+
+th, td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+tr:hover {
+  background: #f9fafb;
+}
+
+/* Table Inputs */
+.table-input {
+  width: 100%;
+  padding: 6px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.table-input:focus {
+  border-color: #667eea;
+}
+
+/* ================= ACTION BUTTONS ================= */
+
+.btn {
+  padding: 6px 10px;
+  border-radius: 6px;
+  margin: 2px;
+  border: none;
+  cursor: pointer;
+}
+
+.edit {
+  background: #3b82f6;
+  color: white;
+}
+
+.edit:hover {
+  background: #2563eb;
+}
+
+.delete {
+  background: #ef4444;
+  color: white;
+}
+
+.delete:hover {
+  background: #dc2626;
+}
+
+/* ================= ADD BUTTON ================= */
+
+.add-btn {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  color: white;
+  margin-top: 10px;
+}
+
+.add-btn:hover {
+  transform: scale(1.03);
+}
+
+/* ================= TOTALS ================= */
+
+.totals {
+  margin-top: 20px;
+  display: flex;
+  gap: 20px;
+}
+
+.total-box {
+  background: #f1f5f9;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+/* ================= SMALL TEXT ================= */
+
+.na-text {
+  color: gray;
+  font-size: 12px;
+}
